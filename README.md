@@ -1,5 +1,5 @@
 # EinkFootPedal
-Schematics and PCB designs for a 4-layer ESP32-based Bluetooth capacative touch board. 
+Schematics and PCB designs for a 3-layer ESP32-based Bluetooth (BLE) capacative touch board. 
 
 > [!NOTE]
 > *This project is still in progress, but the initial schematics and layout are included below.
@@ -15,3 +15,9 @@ Schematics and PCB designs for a 4-layer ESP32-based Bluetooth capacative touch 
 
 ## Initial Layout:
 ![layout](./assets/layout.png)
+
+## Top View:
+![layout](./assets/layout_top.png)
+
+## Bottom View:
+![layout](./assets/layout_bottom.png)
