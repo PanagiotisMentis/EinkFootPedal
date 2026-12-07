@@ -19,7 +19,7 @@ void setup() {
     Serial.println("BLE server failed to start!");
   }
 
-  Serial.println("Type 'n' into Serial Monitor to send a notification.");
+  Serial.println("Sends NEXT_PAGE text once every 4 seconds.").
 }
 
 void loop() {
