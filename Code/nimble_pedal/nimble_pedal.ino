@@ -4,6 +4,9 @@
 #define SERVICE_UUID "a1917659-5f37-45fa-9115-0f1fe645e834"
 #define CHARACTERISTIC_UUID "1d754195-a013-49e8-9172-93489c55198f"
 
+#define TOUCH_PIN 15
+
+bool pressed = false;
 NimBLE_Server bleServer(DEVICE_NAME, SERVICE_UUID, CHARACTERISTIC_UUID);
 
 void setup() {
@@ -19,11 +22,17 @@ void setup() {
     Serial.println("BLE server failed to start!");
   }
 
-  Serial.println("Sends NEXT_PAGE text once every 4 seconds.").
+  Serial.println("Sends NEXT_PAGE text once every 4 seconds.");
 }
 
 void loop() {
-  delay(2000);
-  bool success = bleServer.notifyNextPageState("NEXT_PAGE");
-  delay(2000);
+  if (!digitalRead(TOUCH_PIN)) {
+    pressed = false;
+    return;
+  }
+
+  if (!pressed) {
+    bool success = bleServer.notifyNextPageState("NEXT_PAGE");
+    pressed = true;
+  } 
 }
