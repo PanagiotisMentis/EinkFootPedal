@@ -14,10 +14,10 @@ Schematics and PCB designs for a 3-layer ESP32-based Bluetooth (BLE) capacative 
 ![main_schematic](./assets/schematic.png)
 
 ## Initial Layout:
-<img src="./assets/layout.ppg" alt="layout screenshot" width="200"/>
+<img src="./assets/layout.png" alt="layout screenshot" width="400"/>
 
-## Top View:
-<img src="./assets/layout_top.ppg" alt="layout top screenshot" width="200"/>
-
-## Bottom View:
-<img src="./assets/layout_bottom.ppg" alt="layout bottom screenshot" width="200"/>
+## Top/Bottom View:
+<p align="center">
+<img src="./assets/layout_top.png" alt="layout top screenshot" width="300"/>
+<img src="./assets/layout_bottom.png" alt="layout bottom screenshot" width="300"/>
+</p>
